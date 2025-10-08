@@ -25,6 +25,11 @@ header > nav{
 img{
     text-align: center;
 }
+.view-photo{
+    width: 500px;
+}
+
+
 main{
     text-align: center;
 }
