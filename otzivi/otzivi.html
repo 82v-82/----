@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы о нашем сайте</title>
+    <link rel="stylesheet" href="otzv.css">
+</head>
+<body>
+    <div class="container">
+        <div class="reviews-section">
+            <h1 class="section-title">Отзывы наших клиентов</h1>
+            <p class="section-subtitle">Узнайте, что говорят о нас пользователи</p>
+            
+            <div class="tabs-container">
+                <div class="tabs">
+                    <button class="tab active" data-tab="all">Все отзывы</button>
+                    <button class="tab" data-tab="positive">Позитивные</button>
+                    <button class="tab" data-tab="critical">С предложениями</button>
+                </div>
+                
+                <div class="tab-content active" id="all">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar"></div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">15 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                        <p class="review-text">Отличный сайт! Очень удобный интерфейс и быстрая загрузка страниц.</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar"></div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">12 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                        <p class="review-text">Отличный сайт, но можно улучшить мобильную версию.</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar"></div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">10 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                        <p class="review-text">Отличный сайт с понятной навигацией и полезным контентом.</p>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="positive">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar">U1</div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">15 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                        <p class="review-text">Отличный сайт! Очень удобный интерфейс и быстрая загрузка страниц.</p>
+</div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar">U3</div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">10 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                        <p class="review-text">Отличный сайт с понятной навигацией и полезным контентом.</p>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="critical">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="user-info">
+                                <div class="avatar"></div>
+                                <div class="user-details">
+                                    <h3>Name</h3>
+                                    <span class="date">12 января 2024</span>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                        <p class="review-text">Отличный сайт, но можно улучшить мобильную версию.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="add-review">
+                <h3>Оставить отзыв</h3>
+                <form class="review-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Ваш отзыв" class="form-textarea"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <div class="rating-select">
+                            <span>Оценка:</span>
+                            <div class="stars">
+                                <span class="star" data-rating="1">☆</span>
+                                <span class="star" data-rating="2">☆</span>
+                                <span class="star" data-rating="3">☆</span>
+                                <span class="star" data-rating="4">☆</span>
+                                <span class="star" data-rating="5">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить отзыв</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
